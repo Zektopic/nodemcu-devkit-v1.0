@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "nodemcu")(type "KiCad")(uri "${KIPRJMOD}/lib/nodemcu.kicad_sym")(options "")(descr "Parts used on this board"))
+)
