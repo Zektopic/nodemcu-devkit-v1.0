@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "nodemcu")(type "KiCad")(uri "${KIPRJMOD}/lib/nodemcu.pretty")(options "")(descr "Footprints used on this board"))
+)
