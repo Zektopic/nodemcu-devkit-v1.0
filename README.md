@@ -49,7 +49,7 @@ Two small changes to know about when you program the USB chip itself: the CP2102
 - **Too much capacitance on USB.** About 20 uF sat on the 5 V input. USB 2.0 allows 10 uF when plugging in. V1.1 has 5.8 uF.
 - **Deep sleep resistor.** With the 0 ohm R10 fitted, pressing RST shorted GPIO16 straight to ground. V1.1 puts 470 ohm in the way.
 - **No small capacitor at the ESP module's supply pin.** V1.1 has 100 nF and 10 uF beside it.
-- **VBUS pin of the USB chip tied straight to 5 V.** The CP2102 datasheet asks for a resistor when the chip can be unpowered while USB is present. V1.1 has the divider.
+- **VBUS pin of the USB chip tied straight to 5 V.** The CP2102 datasheet asks for a resistor divider when the chip can be unpowered while USB is present. V1.1 has one.
 - **Flash bus names.** The V1.0 schematic calls the module's CMD line `SPI_MOSI` and SD1 `SPI_INT`. V1.1 uses `SD_CMD`, `SD_D0`, `SD_D1` and `SD_CLK`, matching the header labels. The wiring is the same.
 
 ### Power
